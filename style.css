@@ -523,7 +523,7 @@ main { flex: 1; }
   }
 }
 
-/* ---------- 17. Cabecera con botón de idioma ---------- */
+/* ---------- 17. Cabecera con selector de idioma ---------- */
 .header-right {
   display: flex;
   align-items: center;
@@ -549,7 +549,6 @@ main { flex: 1; }
   color: var(--on-primary);
 }
 
-/* En móvil/tablet, el botón va debajo del logo y alineado a la izquierda */
 @media (max-width: 860px) {
   .header-right {
     flex-direction: column;
