@@ -2,6 +2,7 @@
 // LASHOUT — comportamiento de la web
 // =========================================================
 
+// ---- 1. Botones "Info" de los directos ----
 const botonesInfo = document.querySelectorAll(".btn-info");
 
 botonesInfo.forEach((boton) => {
@@ -21,10 +22,12 @@ botonesInfo.forEach((boton) => {
   });
 });
 
+// ---- 2. Traducciones ES / EN ----
 const traducciones = {
   es: {
     nav_about: "Sobre nosotros",
     nav_music: "Música",
+    nav_gallery: "Galería",
     nav_gigs: "Directos",
     nav_social: "Redes",
     nav_contact: "Contacto",
@@ -48,6 +51,9 @@ const traducciones = {
     music_live_p: "Directos íntegros, ensayos y grabaciones caseras desde salas y ateneos de Barcelona. Sin filtros de estudio.",
     music_latest: "Últimos vídeos en @lashout-hc",
     music_btn: "Ir al canal @lashout-hc",
+    gallery_title: "Galería",
+    gallery_sub: "FOTOS DE DIRECTO / DIY",
+    gallery_credits_label: "FOTOS POR:",
     gigs_title: "Directos",
     gigs_season: "TEMPORADA 2026",
     gigs_next: "PRÓXIMAS FECHAS",
@@ -68,6 +74,7 @@ const traducciones = {
   en: {
     nav_about: "About us",
     nav_music: "Music",
+    nav_gallery: "Gallery",
     nav_gigs: "Live",
     nav_social: "Socials",
     nav_contact: "Contact",
@@ -91,6 +98,9 @@ const traducciones = {
     music_live_p: "Full live sets, rehearsals and home recordings from venues and social centers in Barcelona. No studio filters.",
     music_latest: "Latest videos on @lashout-hc",
     music_btn: "Go to @lashout-hc channel",
+    gallery_title: "Gallery",
+    gallery_sub: "LIVE / DIY PHOTOS",
+    gallery_credits_label: "PHOTOS BY:",
     gigs_title: "Live",
     gigs_season: "2026 SEASON",
     gigs_next: "UPCOMING DATES",
@@ -179,3 +189,37 @@ if (langBtn) {
 }
 
 aplicarIdioma(idiomaActual);
+
+// ---- 3. Modal de la galería ----
+const galleryItems = document.querySelectorAll(".gallery-item");
+const modal = document.getElementById("gallery-modal");
+const modalImg = document.getElementById("modal-img");
+const modalTitle = document.getElementById("modal-title");
+const modalDate = document.getElementById("modal-date");
+const modalDesc = document.getElementById("modal-desc");
+const closeModalBtn = document.getElementById("close-modal");
+
+if (modal) {
+  galleryItems.forEach((item) => {
+    item.addEventListener("click", () => {
+      const img = item.querySelector("img");
+      if (!img) return;
+
+      modalImg.src = img.src;
+      modalImg.alt = img.alt;
+      modalTitle.textContent = item.dataset.title || "";
+      modalDate.textContent = item.dataset.date || "";
+      modalDesc.textContent = item.dataset.info || "";
+
+      modal.showModal();
+    });
+  });
+
+  if (closeModalBtn) {
+    closeModalBtn.addEventListener("click", () => modal.close());
+  }
+
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) modal.close();
+  });
+}
