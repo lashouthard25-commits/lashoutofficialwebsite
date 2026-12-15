@@ -156,7 +156,4 @@ main { flex: 1; }
   font-family: var(--font-body);
   font-weight: 700;
   font-size: 15px;
-  line-height: 1.2;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  transition
+  line-height: 
