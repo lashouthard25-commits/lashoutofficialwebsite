@@ -672,3 +672,60 @@ main { flex: 1; }
   border-top: 1px solid #222;
   margin-top: var(--gutter-md);
 }
+
+/* ---------- 21. Centrar últimas fotos y créditos ---------- */
+
+/* Centrar las 2 últimas fotos de la galería */
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gutter-md);
+}
+
+.gallery-item {
+  /* En escritorio caben 4 por fila (25% del ancho menos el hueco) */
+  flex: 0 1 calc(25% - var(--gutter-md));
+  min-width: 240px;
+}
+
+/* En tablet/móvil que se adapten mejor */
+@media (max-width: 1024px) {
+  .gallery-item {
+    flex: 0 1 calc(33.333% - var(--gutter-md));
+  }
+}
+@media (max-width: 768px) {
+  .gallery-item {
+    flex: 0 1 calc(50% - var(--gutter-md));
+  }
+}
+@media (max-width: 480px) {
+  .gallery-item {
+    flex: 0 1 100%;
+  }
+}
+
+/* Centrar los créditos de los fotógrafos */
+.gallery-credits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  text-align: center;
+  gap: var(--gutter-md);
+}
+
+.photographers-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--gutter-md);
+}
+
+@media (max-width: 640px) {
+  .gallery-credits {
+    flex-direction: column;
+    align-items: center;
+  }
+}
