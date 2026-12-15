@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" href="img/favicon.png">
   <meta name="description" content="Lashout, banda de hardcore de Barcelona. Directos, música y redes oficiales.">
 
-  <!-- Open Graph / Vista previa al compartir enlaces (WhatsApp, Discord, Instagram, etc.) -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="LASHOUT — Hardcore from Barcelona">
   <meta property="og:description" content="Banda de hardcore punk de Barcelona. Directos crudos, DIY underground y nuevas fechas.">
@@ -18,7 +18,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
 
-  <!-- Twitter / X (opcional pero recomendado) -->
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LASHOUT — Hardcore from Barcelona">
   <meta name="twitter:description" content="Banda de hardcore punk de Barcelona. Directos crudos, DIY underground y nuevas fechas.">
@@ -31,7 +31,6 @@
 </head>
 <body>
 
-  <!-- Grano de fotocopia (halftone) por encima de toda la página -->
   <svg class="grain" aria-hidden="true">
     <defs>
       <pattern id="xerox-halftone" width="6" height="6" patternUnits="userSpaceOnUse">
@@ -44,7 +43,7 @@
 
   <div class="page">
 
-        <!-- 1. CABECERA -->
+    <!-- 1. CABECERA -->
     <header class="site-header">
       <div class="container header-inner">
         <a href="#inicio" class="logo" aria-label="LASHOUT Inicio">
@@ -60,7 +59,6 @@
             <a href="#contacto" class="nav-link nav-link-box" data-i18n="nav_contact">Contacto</a>
           </nav>
 
-          <!-- Selector de idioma -->
           <button type="button" id="lang-toggle" class="lang-btn" aria-label="Cambiar idioma">
             EN
           </button>
@@ -78,7 +76,6 @@
             <span class="label-sm text-primary" data-i18n="hero_diy">DIY UNDERGROUND</span>
           </div>
 
-          <!-- Wordmark con imagen -->
           <div class="hero-wordmark">
             <h1 class="sr-only">LASHOUT</h1>
             <img src="img/wordmark.png" alt="LASHOUT" class="wordmark-img">
@@ -149,16 +146,13 @@
             </div>
 
             <div class="video-card-body">
-              <!-- Imagen del directo con enlace al canal -->
               <div class="video-frame">
                 <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="video-link">
-                  <!-- Busca la foto en img/palos.jpg y, si no está ahí, en la misma carpeta que index.html -->
                   <img src="img/palos.jpg" onerror="this.onerror=null;this.src='palos.jpg';" width="1440" height="1080" decoding="async" alt="LASHOUT en directo en Barcelona — vídeo en YouTube @lashout-hc">
                   <span class="play-badge" data-i18n="music_play">▶ REPRODUCIR EN YOUTUBE</span>
                 </a>
               </div>
 
-              <!-- Info del canal -->
               <div class="video-info">
                 <div class="video-info-top">
                   <span class="label-sm text-primary" data-i18n="music_live">GRABACIONES EN DIRECTO</span>
@@ -191,7 +185,6 @@
             <span class="label-lg text-variant" data-i18n="gigs_season">TEMPORADA 2026</span>
           </div>
 
-          <!-- Estado vacío: próximas fechas -->
           <div class="empty-state">
             <div class="empty-state-text">
               <span class="label-sm text-primary" data-i18n="gigs_next">PRÓXIMAS FECHAS</span>
@@ -202,7 +195,6 @@
             <a href="mailto:lashout.hard25@gmail.com?subject=Booking%20LASHOUT" class="btn btn-secondary" data-i18n="gigs_booking">Contratación</a>
           </div>
 
-          <!-- Archivo de directos. Cada <li> es un concierto -->
           <div class="gigs">
             <span class="label-sm text-variant" data-i18n="gigs_archive">ARCHIVO DE DIRECTOS RECIENTES</span>
 
@@ -226,9 +218,9 @@
                 <span class="gig-venue title-lg">ROCKETES (KASAL JOVES ROQUETES)</span>
                 <span class="gig-city body-md">Barcelona</span>
                 <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-1" aria-expanded="false" aria-controls="gig-1">Info</button>
+                  <button type="button" class="btn-info" data-target="gig-2" aria-expanded="false" aria-controls="gig-2" data-i18n="gig_info_btn">Info</button>
                 </div>
-                <div id="gig-1" class="gig-detail" hidden>
+                <div id="gig-2" class="gig-detail" hidden>
                   BANDAS:
                   LASHOUT + ALKYMIA + LOCRIA + HEAVEN
                   ENTRADA GRATUITA
@@ -240,9 +232,9 @@
                 <span class="gig-venue title-lg">PALAU ALOS</span>
                 <span class="gig-city body-md">Barcelona</span>
                 <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-2" aria-expanded="false" aria-controls="gig-2">Info</button>
+                  <button type="button" class="btn-info" data-target="gig-3" aria-expanded="false" aria-controls="gig-3" data-i18n="gig_info_btn">Info</button>
                 </div>
-                <div id="gig-2" class="gig-detail" hidden>
+                <div id="gig-3" class="gig-detail" hidden>
                   BANDAS:
                   LASHOUT + WHITEHOLE + HEAVEN + ERISXP
                   Set completo grabado en vídeo — Disponible en YouTube (@lashout-hc).
@@ -254,9 +246,9 @@
                 <span class="gig-venue title-lg">LA CINETIKA</span>
                 <span class="gig-city body-md">Barcelona</span>
                 <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-3" aria-expanded="false" aria-controls="gig-3">Info</button>
+                  <button type="button" class="btn-info" data-target="gig-4" aria-expanded="false" aria-controls="gig-4" data-i18n="gig_info_btn">Info</button>
                 </div>
-                <div id="gig-3" class="gig-detail" hidden>
+                <div id="gig-4" class="gig-detail" hidden>
                   Noche de hardcore DIY en el distrito de Sant Andreu.
                   BANDAS:
                   LASHOUT + BLOQUE + FLASH + DAMASCO + DARK SIDE OF SOUL
@@ -270,9 +262,9 @@
                 <span class="gig-venue title-lg">SmadFest</span>
                 <span class="gig-city body-md">Barcelona</span>
                 <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-4" aria-expanded="false" aria-controls="gig-4">Info</button>
+                  <button type="button" class="btn-info" data-target="gig-5" aria-expanded="false" aria-controls="gig-5" data-i18n="gig_info_btn">Info</button>
                 </div>
-                <div id="gig-4" class="gig-detail" hidden>
+                <div id="gig-5" class="gig-detail" hidden>
                   Festival independiente de verano — Grabación en directo disponible en YouTube.
                   ENTRADA GRATUITA
                 </div>
@@ -282,43 +274,43 @@
         </div>
       </section>
     
-<!-- 6. REDES -->
-<section id="redes" class="section section-socials">
-  <div class="container socials-head">
-    <h2 class="label-lg text-primary" data-i18n="socials_title">Redes</h2>
-  </div>
+      <!-- 6. REDES -->
+      <section id="redes" class="section section-socials">
+        <div class="container socials-head">
+          <h2 class="label-lg text-primary" data-i18n="socials_title">Redes</h2>
+        </div>
 
-  <nav aria-label="Redes sociales de LASHOUT">
-    <ul class="social-list">
-      <li>
-        <a href="https://www.instagram.com/lashout.hc/" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-instagram">
-          <span class="social-name display-lg">Instagram</span>
-          <span class="label-lg">@lashout.hc</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-youtube">
-          <span class="social-name display-lg">YouTube</span>
-          <span class="label-lg">@lashout-hc</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.tiktok.com/@lashout.hc?_r=1&_t=ZN-9CF8aZMmHcU" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-tiktok">
-          <span class="social-name display-lg">TikTok</span>
-          <span class="label-lg">@lashout.hc</span>
-        </a>
-      </li>
-      <li>
-        <a href="https://www.facebook.com/share/1GXM6tRvZL/" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-facebook">
-          <span class="social-name display-lg">Facebook</span>
-          <span class="label-lg">LASHOUT HC</span>
-        </a>
-          </li>
-        </ul>
+        <nav aria-label="Redes sociales de LASHOUT">
+          <ul class="social-list">
+            <li>
+              <a href="https://www.instagram.com/lashout.hc/" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-instagram">
+                <span class="social-name display-lg">Instagram</span>
+                <span class="label-lg">@lashout.hc</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-youtube">
+                <span class="social-name display-lg">YouTube</span>
+                <span class="label-lg">@lashout-hc</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.tiktok.com/@lashout.hc?_r=1&_t=ZN-9CF8aZMmHcU" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-tiktok">
+                <span class="social-name display-lg">TikTok</span>
+                <span class="label-lg">@lashout.hc</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/share/1GXM6tRvZL/" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-facebook">
+                <span class="social-name display-lg">Facebook</span>
+                <span class="label-lg">LASHOUT HC</span>
+              </a>
+            </li>
+          </ul>
         </nav>
-        </section>
+      </section>
 
-          <!-- 7. CONTACTO (sección oscura) -->
+      <!-- 7. CONTACTO (sección oscura) -->
       <section id="contacto" class="contact">
         <div class="container contact-inner">
           <span class="label-lg" data-i18n="contact_label">CONTACTO</span>
@@ -326,10 +318,8 @@
             Conciertos, entrevistas, colaboraciones y prensa.
           </p>
           
-          <!-- Formulario de contacto -->
           <form action="https://formspree.io/f/mjyrwjwo" method="POST" class="contact-form">
-            <!-- Redirige al usuario a la sección de música tras enviar el mensaje -->
-            <input type="hidden" name="_next" value="https://vuestraweb.com/#musica">
+            <input type="hidden" name="_next" value="https://lashoutofficialwebsite.netlify.app/#musica">
 
             <div class="form-group">
               <label for="nombre" class="label-sm" data-i18n="contact_name">Nombre / Banda</label>
@@ -362,11 +352,12 @@
 
           <p class="body-md" style="margin-top: 2rem; font-size: 14px; color: var(--surface);" data-i18n="contact_or">
             O si lo prefieres, escríbenos directamente a: <br>
-            <!-- Aquí está el azul de la web aplicado al enlace -->
             <a href="mailto:lashout.hard25@gmail.com" class="contact-mail text-primary" style="font-size: 1.2rem; display: inline-block; margin-top: 8px;">
               lashout.hard25@gmail.com
             </a>
           </p>
+        </div>
+      </section>
 
     </main>
 
@@ -378,7 +369,6 @@
           <span class="label-sm">BCN HC</span>
         </div>
         
-        <!-- Crédito de Alex -->
         <div class="footer-credit">
           <span class="body-md text-variant" style="color: #888; font-size: 14px;">
             Web programada por <strong style="color: var(--surface); letter-spacing: 0.05em;">ALEX</strong> (Guitarra)
@@ -390,8 +380,6 @@
   </div>
 
   <script src="script.js"></script>
-
-<script data-goatcounter="https://axxlfck33.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-        
+  <script data-goatcounter="https://axxlfck33.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
