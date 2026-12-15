@@ -665,3 +665,10 @@ main { flex: 1; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- 20. Derechos de autor ---------- */
+.footer-copyright {
+  padding-bottom: var(--gutter-lg);
+  border-top: 1px solid #222;
+  margin-top: var(--gutter-md);
+}
