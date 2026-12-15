@@ -99,4 +99,12 @@ const traducciones = {
     music_latest: "Latest videos on @lashout-hc",
     music_btn: "Go to @lashout-hc channel",
     gallery_title: "Gallery",
-    gallery_sub: "
+    gallery_sub: "LIVE / DIY PHOTOS",
+    gallery_credits_label: "PHOTOS BY:",
+    gigs_title: "Live",
+    gigs_season: "2026 SEASON",
+    gigs_next: "UPCOMING DATES",
+    gigs_empty: "No dates announced yet. If you want us to play at your venue or event, get in touch.",
+    gigs_booking: "Booking",
+    gigs_archive: "RECENT SHOWS ARCHIVE",
+    gig_info_btn: "Info
