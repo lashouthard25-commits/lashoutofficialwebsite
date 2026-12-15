@@ -22,7 +22,7 @@ botonesInfo.forEach((boton) => {
   });
 });
 
-// ---- 2. Traducciones ES / EN ----
+// ---- 2. Traducciones ES / EN / CA ----
 const traducciones = {
   es: {
     nav_about: "Sobre nosotros",
@@ -117,6 +117,53 @@ const traducciones = {
     contact_message: "Message",
     contact_send: "Send message",
     contact_or: "Or if you prefer, email us directly at:"
+  },
+  ca: {
+    nav_about: "Sobre nosaltres",
+    nav_music: "Música",
+    nav_gallery: "Galeria",
+    nav_gigs: "Directes",
+    nav_social: "Xarxes",
+    nav_contact: "Contacte",
+    hero_stamp: "BARNA HC",
+    hero_diy: "DIY UNDERGROUND",
+    hero_sub: "Hardcore from Barcelona.",
+    hero_yt: "Veure a YouTube",
+    hero_ig: "Seguir a Instagram",
+    about_title: "Sobre nosaltres",
+    about_sub: "Hardcore from BARNA",
+    about_p1: "LASHOUT és una banda de hardcore punk de Barcelona, formada el 2025, per 4 joves d'entre 17 i 19 anys de l'escena DIY underground, amb un so cru i directe agressiu. Estem influenciats per bandes com Speed, Turnstile, Title Fight, Drain, etc.",
+    about_p2: 'Directes íntegres, assajos i gravacions casolanes. El mateix soroll del local, sense filtres d\'estudi. El nostre lema és "Beautiful Things Can Be Aggressive" (Les coses boniques poden ser agressives). La música és la nostra manera d\'expressar-nos i connectar amb la gent. Volem transmetre energia i passió en cada cançó i en cada concert.',
+    fact_city: "Ciutat",
+    fact_style: "Estil",
+    fact_scene: "Escena",
+    music_title: "Música",
+    music_official: "CANAL OFICIAL — @LASHOUT-HC",
+    music_play: "▶ REPRODUIR A YOUTUBE",
+    music_live: "GRAVACIONS EN DIRECTE",
+    music_live_h: "RAW HC LIVE TAPES",
+    music_live_p: "Directes íntegres, assajos i gravacions casolanes des de sales i ateneus de Barcelona. Sense filtres d'estudi.",
+    music_latest: "Últims vídeos a @lashout-hc",
+    music_btn: "Anar al canal @lashout-hc",
+    gallery_title: "Galeria",
+    gallery_sub: "FOTOS DE DIRECTE / DIY",
+    gallery_credits_label: "FOTOS PER:",
+    gigs_title: "Directes",
+    gigs_season: "TEMPORADA 2026",
+    gigs_next: "PROPERES DATES",
+    gigs_empty: "Encara no hi ha dates anunciades. Si vols que toquem a la teva sala o esdeveniment, escriu-nos.",
+    gigs_booking: "Contractació",
+    gigs_archive: "ARXIU DE DIRECTES RECENTS",
+    gig_info_btn: "Info",
+    socials_title: "Xarxes",
+    contact_label: "CONTACTE",
+    contact_text: "Concerts, entrevistes, col·laboracions i premsa.",
+    contact_name: "Nom / Banda",
+    contact_email: "Email",
+    contact_subject: "Assumpte",
+    contact_message: "Missatge",
+    contact_send: "Enviar missatge",
+    contact_or: "O si ho prefereixes, escriu-nos directament a:"
   }
 };
 
@@ -158,6 +205,17 @@ function aplicarIdioma(idioma) {
       selectAsunto.options[3].text = "Collaboration";
       selectAsunto.options[4].text = "Other";
     }
+  } else if (idioma === "ca") {
+    if (inputNombre) inputNombre.placeholder = "El teu nom o el de la teva banda";
+    if (inputEmail) inputEmail.placeholder = "tu@email.com";
+    if (textareaMensaje) textareaMensaje.placeholder = "Explica'ns què necessites...";
+    if (selectAsunto) {
+      selectAsunto.options[0].text = "Selecciona un motiu...";
+      selectAsunto.options[1].text = "Concert / Booking";
+      selectAsunto.options[2].text = "Entrevista / Premsa";
+      selectAsunto.options[3].text = "Col·laboració";
+      selectAsunto.options[4].text = "Altre";
+    }
   } else {
     if (inputNombre) inputNombre.placeholder = "Tu nombre o el de tu banda";
     if (inputEmail) inputEmail.placeholder = "tu@email.com";
@@ -173,7 +231,7 @@ function aplicarIdioma(idioma) {
 
   const btn = document.getElementById("lang-toggle");
   if (btn) {
-    btn.textContent = idioma === "es" ? "EN" : "ES";
+    btn.textContent = idioma === "es" ? "EN" : idioma === "en" ? "CA" : "ES";
   }
 
   document.documentElement.lang = idioma;
@@ -184,7 +242,13 @@ function aplicarIdioma(idioma) {
 const langBtn = document.getElementById("lang-toggle");
 if (langBtn) {
   langBtn.addEventListener("click", () => {
-    aplicarIdioma(idiomaActual === "es" ? "en" : "es");
+    if (idiomaActual === "es") {
+      aplicarIdioma("en");
+    } else if (idiomaActual === "en") {
+      aplicarIdioma("ca");
+    } else {
+      aplicarIdioma("es");
+    }
   });
 }
 
