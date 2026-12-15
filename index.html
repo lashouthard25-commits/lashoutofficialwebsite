@@ -1,3 +1,10 @@
+Aquí tienes tu archivo **`index.html` completo y actualizado** con las rutas corregidas (`foto%201.jpg`, etc.) para que todas las fotos carguen sin problemas en GitHub Pages, la galería colocada después de Directos y los créditos centrados.
+
+> **Nota:** He usado `%20` en lugar de un espacio normal (`foto%201.jpg`), que es la forma segura de escribir espacios en rutas web. También he quitado los duplicados/huecos para que coincida exactamente con lo que tienes en tu GitHub (`foto 1` a `foto 36`, saltando la 11 y la 17 que no existen).
+
+Copia todo esto en tu `index.html`:
+
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -465,4 +472,63 @@
                 <option value="" disabled selected>Selecciona un motivo...</option>
                 <option value="Concierto">Concierto / Booking</option>
                 <option value="Entrevista">Entrevista / Prensa</option>
-                <option value
+                <option value="Colaboracion">Colaboración</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="mensaje" class="label-sm" data-i18n="contact_message">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos qué necesitas..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-i18n="contact_send">Enviar mensaje</button>
+          </form>
+
+          <p class="body-md" style="margin-top: 2rem; font-size: 14px; color: var(--surface);" data-i18n="contact_or">
+            O si lo prefieres, escríbenos directamente a: <br>
+            <a href="mailto:lashout.hard25@gmail.com" class="contact-mail text-primary" style="font-size: 1.2rem; display: inline-block; margin-top: 8px;">
+              lashout.hard25@gmail.com
+            </a>
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. PIE -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="body-md">Lashout, Barcelona.</span>
+          <span class="label-sm">BCN HC</span>
+        </div>
+        
+        <div class="footer-credit">
+          <span class="body-md text-variant" style="color: #888; font-size: 14px;">
+            Web programada por <strong style="color: var(--surface); letter-spacing: 0.05em;">ALEX</strong> (Guitarra)
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Modal para ampliar fotos de la galería -->
+  <dialog id="gallery-modal" class="gallery-modal">
+    <div class="gallery-modal-content">
+      <button type="button" id="close-modal" class="modal-close" aria-label="Cerrar">✕</button>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-info">
+        <span id="modal-date" class="label-sm text-primary"></span>
+        <h3 id="modal-title" class="headline-lg"></h3>
+        <p id="modal-desc" class="body-md"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script data-goatcounter="https://axxlfck33.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
+```
