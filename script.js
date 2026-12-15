@@ -2,7 +2,6 @@
 // LASHOUT — comportamiento de la web
 // =========================================================
 
-// ---- Botones "Info" de los directos ----
 const botonesInfo = document.querySelectorAll(".btn-info");
 
 botonesInfo.forEach((boton) => {
@@ -22,7 +21,6 @@ botonesInfo.forEach((boton) => {
   });
 });
 
-// ---- Traducciones ES / EN ----
 const traducciones = {
   es: {
     nav_about: "Sobre nosotros",
