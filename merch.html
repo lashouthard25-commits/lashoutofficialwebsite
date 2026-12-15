@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F3F0EF">
+  <title>Merch — LASHOUT</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <meta name="description" content="Merchandising oficial de LASHOUT. Próximamente.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Grano de fotocopia -->
+  <svg class="grain" aria-hidden="true">
+    <defs>
+      <pattern id="xerox-halftone" width="6" height="6" patternUnits="userSpaceOnUse">
+        <circle cx="1.5" cy="1.5" r="0.7" fill="#000000"></circle>
+        <circle cx="4.5" cy="4.5" r="0.5" fill="#000000"></circle>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#xerox-halftone)"></rect>
+  </svg>
+
+  <div class="page">
+
+    <!-- 1. CABECERA -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="LASHOUT Inicio">
+          <img src="img/logo.png" alt="LASHOUT Logo" height="40" style="width: auto;">
+        </a>
+
+        <div class="header-right">
+          <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html#nosotros" class="nav-link" data-i18n="nav_about">Sobre nosotros</a>
+            <a href="index.html#musica" class="nav-link" data-i18n="nav_music">Música</a>
+            <a href="index.html#directos" class="nav-link" data-i18n="nav_gigs">Directos</a>
+            <a href="index.html#galeria" class="nav-link" data-i18n="nav_gallery">Galería</a>
+            <a href="merch.html" class="nav-link active" data-i18n="nav_merch">Merch</a>
+            <a href="index.html#redes" class="nav-link" data-i18n="nav_social">Redes</a>
+            <a href="index.html#contacto" class="nav-link nav-link-box" data-i18n="nav_contact">Contacto</a>
+          </nav>
+
+          <button type="button" id="lang-toggle" class="lang-btn" aria-label="Cambiar idioma">
+            EN
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- SECCIÓN MERCH (PRÓXIMAMENTE) -->
+      <section id="merch" class="section">
+        <div class="container section-inner">
+          <div class="section-head">
+            <h2 class="display-lg" data-i18n="merch_title">Merch</h2>
+            <span class="label-lg text-variant" data-i18n="merch_sub">PRÓXIMAMENTE / COMING SOON</span>
+          </div>
+
+          <div class="empty-state merch-soon">
+            <div class="empty-state-text">
+              <span class="label-sm text-primary" data-i18n="merch_soon_label">EN PRODUCCIÓN</span>
+              <p class="title-lg" data-i18n="merch_soon_text">
+                Actualmente Lashout están trabajando en futuro merchandising. Manteneos atentos a nuestras redes sociales :)
+              </p>
+            </div>
+            <a href="index.html" class="btn btn-primary" data-i18n="merch_back_btn">Volver al inicio</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. PIE -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="body-md">Lashout, Barcelona.</span>
+          <span class="label-sm">BCN HC</span>
+        </div>
+        
+        <div class="footer-credit">
+          <span class="body-md text-variant" style="color: #888; font-size: 14px;">
+            Web programada por <strong style="color: var(--surface); letter-spacing: 0.05em;">ALEX</strong> (Guitarra)
+          </span>
+        </div>
+      </div>
+
+      <!-- Frase de derechos reservados -->
+      <div class="container footer-copyright">
+        <p class="label-sm" style="color: #888; text-transform: none; letter-spacing: 0.02em; text-align: center; margin-top: 1rem;">
+          © 2026 LASHOUT. Todos los derechos reservados. Diseño y programación originales — queda prohibida su reproducción total o parcial sin autorización.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+  <script data-goatcounter="https://axxlfck33.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
