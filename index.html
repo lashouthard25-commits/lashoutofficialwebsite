@@ -26,7 +26,7 @@
   <meta name="twitter:title" content="LASHOUT — Hardcore from Barcelona">
   <meta name="twitter:description" content="Banda de hardcore punk de Barcelona. Directos crudos, DIY underground y nuevas fechas.">
   <meta name="twitter:image" content="https://lashout-hc.com/img/og-image.jpg">
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
@@ -64,6 +64,7 @@
             <a href="#contacto" class="nav-link nav-link-box" data-i18n="nav_contact">Contacto</a>
           </nav>
 
+          <!-- Selector de idioma: ES -> EN -> CA -->
           <button type="button" id="lang-toggle" class="lang-btn" aria-label="Cambiar idioma">
             EN
           </button>
@@ -277,47 +278,58 @@
           </div>
 
           <div class="gallery-grid">
+            <!-- 1. SMADFEST (19 SEP 2026) -->
             <figure class="gallery-item" data-title="SMADFEST" data-date="19 SEP 2026" data-info="BANDAS: LASHOUT · Set completo grabado en vídeo.">
               <img src="img/galeria/foto1.jpg" alt="LASHOUT en directo en SmadFest" loading="lazy">
             </figure>
 
+            <!-- 2. SMADFEST (Alex) -->
             <figure class="gallery-item" data-title="SMADFEST" data-date="19 SEP 2026" data-info="ALEX DANDOLE EMOTISA INSANA · BANDAS: LASHOUT · Set completo grabado en vídeo.">
               <img src="img/galeria/foto7.jpg" alt="LASHOUT en directo en SmadFest" loading="lazy">
             </figure>
 
+            <!-- 3. LA CINETIKA (26 SEP 2026) -->
             <figure class="gallery-item" data-title="LA CINETIKA" data-date="26 SEP 2026" data-info="BANDAS: LASHOUT · Set completo grabado en vídeo.">
               <img src="img/galeria/foto13.jpg" alt="LASHOUT en directo en La Cinetika" loading="lazy">
             </figure>
 
+            <!-- 4. LA CINETIKA (26 SEP 2026) -->
             <figure class="gallery-item" data-title="LA CINETIKA" data-date="2026" data-info="Noche de hardcore DIY en el distrito de Sant Andreu. BANDAS: LASHOUT + BLOQUE + FLASH + DAMASCO + DARK SIDE OF SOUL · Set completo grabado en vídeo disponible en YouTube · Taquilla Inversa">
               <img src="img/galeria/foto14.jpg" alt="LASHOUT en directo en La Cinetika" loading="lazy">
             </figure>
 
+            <!-- 5. PALAU ALOS (24 OCT 2026) -->
             <figure class="gallery-item" data-title="PALAU ALOS" data-date="24 OCT 2026" data-info="BANDAS: LASHOUT + WHITEHOLE + HEAVEN + ERISXP · Set completo grabado en vídeo — Disponible en YouTube (@lashout-hc).">
               <img src="img/galeria/foto4.jpg" alt="LASHOUT en directo en Palau Alós" loading="lazy">
             </figure>
 
+            <!-- 6. PALAU ALOS (24 OCT 2026) -->
             <figure class="gallery-item" data-title="PALAU ALOS" data-date="24 OCT 2026" data-info="BANDAS: LASHOUT + WHITEHOLE + HEAVEN + ERISXP · Set completo grabado en vídeo — Disponible en YouTube (@lashout-hc).">
               <img src="img/galeria/foto8.jpg" alt="LASHOUT en directo en Palau Alós" loading="lazy">
             </figure>
 
+            <!-- 7. ROCKETES (28 NOV 2026) -->
             <figure class="gallery-item" data-title="ROCKETES" data-date="28 NOV 2026" data-info="BANDAS: LASHOUT + ALKYMIA + LOCRIA + HEAVEN · ENTRADA GRATUITA">
               <img src="img/galeria/foto3.jpg" alt="LASHOUT en directo en Rocketes" loading="lazy">
             </figure>
 
+            <!-- 8. ROCKETES (28 NOV 2026) -->
             <figure class="gallery-item" data-title="ROCKETES" data-date="28 NOV 2026" data-info="BANDAS: LASHOUT + ALKYMIA + LOCRIA + HEAVEN · ENTRADA GRATUITA">
               <img src="img/galeria/foto25.jpg" alt="LASHOUT en directo en Rocketes" loading="lazy">
             </figure>
 
+            <!-- 9. MASIA DE LA GUINAUETA (07 DIC 2026) -->
             <figure class="gallery-item" data-title="MASIA DE LA GUINAUETA" data-date="07 DIC 2026" data-info="BANDAS: LASHOUT + MESTIZA + CUELGUE + DERRADEIRO NIVEL · TAQUILLA INVERSA">
               <img src="img/galeria/foto35.jpg" alt="LASHOUT en directo en Masia de la Guinaueta" loading="lazy">
             </figure>
 
+            <!-- 10. ENSAYO / LOCAL (2026) -->
             <figure class="gallery-item" data-title="ENSAYO / LOCAL" data-date="2026" data-info="ENSAYANDO Y COMPONIENDO :)">
               <img src="img/galeria/foto12.jpg" alt="LASHOUT en el local de ensayo" loading="lazy">
             </figure>
           </div>
 
+          <!-- Créditos de fotógrafos centrados -->
           <div class="gallery-credits">
             <span class="label-sm text-variant" data-i18n="gallery_credits_label">FOTOS POR:</span>
             <ul class="photographers-list">
@@ -384,7 +396,7 @@
           <p class="title-lg contact-text" data-i18n="contact_text">
             Conciertos, entrevistas, colaboraciones y prensa.
           </p>
-          
+
           <form action="https://formspree.io/f/mjyrwjwo" method="POST" class="contact-form">
             <input type="hidden" name="_next" value="https://lashoutofficialwebsite.netlify.app/#musica">
 
@@ -392,7 +404,7 @@
               <label for="nombre" class="label-sm" data-i18n="contact_name">Nombre / Banda</label>
               <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre o el de tu banda">
             </div>
-            
+
             <div class="form-group">
               <label for="email" class="label-sm" data-i18n="contact_email">Email</label>
               <input type="email" id="email" name="email" required placeholder="tu@email.com">
@@ -408,7 +420,7 @@
                 <option value="Otro">Otro</option>
               </select>
             </div>
-            
+
             <div class="form-group">
               <label for="mensaje" class="label-sm" data-i18n="contact_message">Mensaje</label>
               <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos qué necesitas..."></textarea>
@@ -435,7 +447,7 @@
           <span class="body-md">Lashout, Barcelona.</span>
           <span class="label-sm">BCN HC</span>
         </div>
-        
+
         <div class="footer-credit">
           <span class="body-md text-variant" style="color: #888; font-size: 14px;">
             Web programada por <strong style="color: var(--surface); letter-spacing: 0.05em;">ALEX</strong> (Guitarra)
@@ -443,6 +455,7 @@
         </div>
       </div>
 
+      <!-- Frase de derechos reservados -->
       <div class="container footer-copyright">
         <p class="label-sm" style="color: #888; text-transform: none; letter-spacing: 0.02em; text-align: center; margin-top: 1rem;">
           © 2026 LASHOUT. Todos los derechos reservados. Diseño y programación originales — queda prohibida su reproducción total o parcial sin autorización.
