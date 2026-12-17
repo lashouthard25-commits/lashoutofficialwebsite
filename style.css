@@ -473,3 +473,19 @@ main { flex: 1; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- 23. Página Merch (Próximamente) ---------- */
+.nav-link.active {
+  color: var(--primary);
+  border-bottom: 3px solid var(--primary);
+}
+
+.merch-soon {
+  padding: var(--gutter-xl);
+  gap: var(--gutter-lg);
+}
+
+.merch-soon .empty-state-text {
+  gap: var(--gutter-sm);
+  max-width: 55ch;
+}
