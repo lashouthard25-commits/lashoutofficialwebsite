@@ -141,16 +141,3 @@ main { flex: 1; }
   font-size: 13px;
   line-height: 1.2;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.text-primary { color: var(--primary); }
-.text-variant { color: var(--on-surface-variant); }
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: var(--gutter-md) var(--gutter-lg);
-  border: 4px solid var(--outline);
-  font-family: var(--font-body);
