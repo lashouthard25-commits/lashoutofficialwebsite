@@ -1,484 +1,468 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#F3F0EF">
-  <title>LASHOUT — Hardcore from Barcelona</title>
-  <meta name="google-site-verification" content="6tqdd6BCF2k7yTjT_1goZwIkNmKOKCzoRrVLYmHqLow" />
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="img/favicon.png">
-  <meta name="description" content="Lashout, banda de hardcore de Barcelona. Directos, música y redes oficiales.">
-  <meta name="author" content="Alex (LASHOUT)">
-  <meta name="copyright" content="© 2026 LASHOUT. All rights reserved.">
+/* =========================================================
+   LASHOUT — Underground Hardcore Flyer
+   ========================================================= */
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="LASHOUT — Hardcore from Barcelona">
-  <meta property="og:description" content="Banda de hardcore punk de Barcelona. Directos crudos, DIY underground y nuevas fechas.">
-  <meta property="og:url" content="https://lashoutofficialwebsite.netlify.app/">
-  <meta property="og:image" content="https://lashout-hc.com/img/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+:root {
+  --primary: #2C4757;
+  --on-primary: #FFFFFF;
+  --surface: #F3F0EF;
+  --surface-container: #E5E2E1;
+  --on-surface: #000000;
+  --on-surface-variant: #1C1B1B;
+  --surface-inverse: #000000;
+  --on-surface-inverse: #F3F0EF;
+  --outline: #000000;
 
-  <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LASHOUT — Hardcore from Barcelona">
-  <meta name="twitter:description" content="Banda de hardcore punk de Barcelona. Directos crudos, DIY underground y nuevas fechas.">
-  <meta name="twitter:image" content="https://lashout-hc.com/img/og-image.jpg">
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
 
-  <!-- Grano de fotocopia -->
-  <svg class="grain" aria-hidden="true">
-    <defs>
-      <pattern id="xerox-halftone" width="6" height="6" patternUnits="userSpaceOnUse">
-        <circle cx="1.5" cy="1.5" r="0.7" fill="#000000"></circle>
-        <circle cx="4.5" cy="4.5" r="0.5" fill="#000000"></circle>
-      </pattern>
-    </defs>
-    <rect width="100%" height="100%" fill="url(#xerox-halftone)"></rect>
-  </svg>
+  --gutter-xs: 4px;
+  --gutter-sm: 8px;
+  --gutter-md: 16px;
+  --gutter-lg: 24px;
+  --gutter-xl: 32px;
+  --section: 64px;
+  --page-margin: 32px;
+  --maxw: 1280px;
+  --t: 100ms linear;
+}
 
-  <div class="page">
+*, *::before, *::after { box-sizing: border-box; }
 
-    <!-- 1. CABECERA -->
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="#inicio" class="logo" aria-label="LASHOUT Inicio">
-          <img src="img/logo.png" alt="LASHOUT Logo" height="40" style="width: auto;">
-        </a>
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
 
-        <div class="header-right">
-          <nav class="main-nav" aria-label="Navegación principal">
-            <a href="#nosotros" class="nav-link" data-i18n="nav_about">Sobre nosotros</a>
-            <a href="#musica" class="nav-link" data-i18n="nav_music">Música</a>
-            <a href="#directos" class="nav-link" data-i18n="nav_gigs">Directos</a>
-            <a href="#galeria" class="nav-link" data-i18n="nav_gallery">Galería</a>
-            <a href="merch.html" class="nav-link" data-i18n="nav_merch">Merch</a>
-            <a href="#redes" class="nav-link" data-i18n="nav_social">Redes</a>
-            <a href="#contacto" class="nav-link nav-link-box" data-i18n="nav_contact">Contacto</a>
-          </nav>
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  position: relative;
+  min-height: 100vh;
+}
 
-          <button type="button" id="lang-toggle" class="lang-btn" aria-label="Cambiar idioma">
-            EN
-          </button>
-        </div>
-      </div>
-    </header>
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { font: inherit; cursor: pointer; }
 
-    <main>
+::selection { background: var(--primary); color: var(--on-primary); }
+:focus-visible { outline: 4px solid var(--primary); outline-offset: 2px; }
 
-      <!-- 2. HERO -->
-      <section id="inicio" class="section hero">
-        <div class="container hero-inner">
-          <div class="stamp-line">
-            <span class="label-sm" data-i18n="hero_stamp">BARNA HC</span>
-            <span class="label-sm text-primary" data-i18n="hero_diy">DIY UNDERGROUND</span>
-          </div>
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
 
-          <div class="hero-wordmark">
-            <h1 class="sr-only">LASHOUT</h1>
-            <img src="img/wordmark.png" alt="LASHOUT" class="wordmark-img">
-          </div>
+.grain {
+  position: fixed; inset: 0;
+  width: 100%; height: 100%;
+  z-index: 40; opacity: 0.15;
+  pointer-events: none;
+}
 
-          <div class="hero-bottom">
-            <p class="hero-sub" data-i18n="hero_sub">Hardcore from Barcelona.</p>
+.page {
+  position: relative; z-index: 10;
+  display: flex; flex-direction: column;
+  min-height: 100vh;
+}
 
-            <div class="hero-actions">
-              <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="hero_yt">Ver en YouTube</a>
-              <a href="https://www.instagram.com/lashout.hc/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="hero_ig">Seguir en Instagram</a>
-            </div>
-          </div>
-        </div>
-      </section>
+main { flex: 1; }
 
-      <!-- 3. SOBRE NOSOTROS -->
-      <section id="nosotros" class="section">
-        <div class="container section-inner">
-          <div class="section-head">
-            <h2 class="display-lg" data-i18n="about_title">Sobre nosotros</h2>
-            <span class="label-lg text-variant" data-i18n="about_sub">Hardcore from BARNA</span>
-          </div>
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding-left: max(var(--gutter-xl), env(safe-area-inset-left));
+  padding-right: max(var(--gutter-xl), env(safe-area-inset-right));
+}
 
-          <div class="about">
-            <div class="about-copy">
-              <p class="title-lg" data-i18n="about_p1"> 
-                LASHOUT es una banda de hardcore punk de Barcelona, formada en 2025, por 4 chavales jóvenes de entre 17 y 19 años de la escena DIY underground, con un sonido crudo y directo agresivo. Estamos influenciados por bandas como Speed, Turnstile, Title Fight, Drain, etc
-              </p>
-              <p class="body-lg" data-i18n="about_p2">
-                Directos íntegros, ensayos y grabaciones caseras. El mismo ruido del local, sin filtros de estudio.
-                Nuestro lema es "Beautiful Things Can Be Aggressive" (Cosas bonitas pueden ser agresivas). La música es nuestra forma de expresarnos y conectar con la gente. Queremos transmitir energía y pasión en cada canción y en cada concierto.
-              </p>
-            </div>
+.display-lg {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 11vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
 
-            <ul class="about-facts">
-              <li>
-                <span class="label-sm text-primary" data-i18n="fact_city">Ciudad</span>
-                <span class="title-lg">Barcelona</span>
-              </li>
-              <li>
-                <span class="label-sm text-primary" data-i18n="fact_style">Estilo</span>
-                <span class="title-lg">Hardcore</span>
-              </li>
-              <li>
-                <span class="label-sm text-primary" data-i18n="fact_scene">Escena</span>
-                <span class="title-lg">DIY underground</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
+.headline-lg {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
 
-      <!-- 4. MÚSICA -->
-      <section id="musica" class="section">
-        <div class="container section-inner">
-          <div class="section-head">
-            <h2 class="display-lg" data-i18n="music_title">Música</h2>
-            <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="channel-link" data-goatcounter-click="youtube-canal">
-              YOUTUBE.COM/@LASHOUT-HC →
-            </a>
-          </div>
+.title-lg { font-family: var(--font-body); font-weight: 700; font-size: 22px; line-height: 1.3; }
+.body-lg { font-size: 18px; font-weight: 500; line-height: 1.45; }
+.body-md { font-size: 16px; font-weight: 400; line-height: 1.5; }
 
-          <div class="video-card">
-            <div class="video-card-bar">
-              <span class="label-sm" data-i18n="music_official">CANAL OFICIAL — @LASHOUT-HC</span>
-              <span class="label-sm">LASHOUT-HOMEVIDEO-PALOS-10-24-26.MPEG</span>
-            </div>
+.label-lg {
+  font-family: var(--font-body); font-weight: 700;
+  font-size: 15px; line-height: 1.2;
+  letter-spacing: 0.06em; text-transform: uppercase;
+}
 
-            <div class="video-card-body">
-              <div class="video-frame">
-                <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="video-link">
-                  <img src="img/palos.jpg" onerror="this.onerror=null;this.src='palos.jpg';" width="1440" height="1080" decoding="async" alt="LASHOUT en directo en Barcelona — vídeo en YouTube @lashout-hc">
-                  <span class="play-badge" data-i18n="music_play">▶ REPRODUCIR EN YOUTUBE</span>
-                </a>
-              </div>
+.label-sm {
+  font-family: var(--font-body); font-weight: 700;
+  font-size: 13px; line-height: 1.2;
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
 
-              <div class="video-info">
-                <div class="video-info-top">
-                  <span class="label-sm text-primary" data-i18n="music_live">GRABACIONES EN DIRECTO</span>
-                  <h3 class="headline-lg" data-i18n="music_live_h">RAW HC LIVE TAPES</h3>
-                  <p class="body-md text-variant" data-i18n="music_live_p">
-                    Directos íntegros, ensayos y grabaciones caseras desde salas y ateneos de Barcelona. Sin filtros de estudio.
-                  </p>
-                </div>
+.text-primary { color: var(--primary); }
+.text-variant { color: var(--on-surface-variant); }
 
-                <div class="video-info-bottom">
-                  <span class="label-sm text-variant" data-i18n="music_latest">Últimos vídeos en @lashout-hc</span>
-                  <ul class="video-list">
-                    <li>• PALAU ALÓS — 24.10.26</li>
-                    <li>• CINETIK — 26.09.26</li>
-                    <li>• SMADFEST — 19.09.26</li>
-                  </ul>
-                  <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="btn btn-dark" data-i18n="music_btn">Ir al canal @lashout-hc</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: var(--gutter-md) var(--gutter-lg);
+  border: 4px solid var(--outline);
+  font-family: var(--font-body); font-weight: 700; font-size: 15px;
+  line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase;
+  transition: background-color var(--t), color var(--t), border-color var(--t);
+}
 
-      <!-- 5. DIRECTOS -->
-      <section id="directos" class="section">
-        <div class="container section-inner section-inner-wide">
-          <div class="section-head">
-            <h2 class="display-lg" data-i18n="gigs_title">Directos</h2>
-            <span class="label-lg text-variant" data-i18n="gigs_season">TEMPORADA 2026</span>
-          </div>
+.btn-primary { background: var(--primary); color: var(--on-primary); }
+.btn-primary:hover { background: var(--surface-inverse); color: var(--on-surface-inverse); }
+.btn-secondary { background: var(--surface); color: var(--on-surface); }
+.btn-secondary:hover { background: var(--surface-inverse); color: var(--on-surface-inverse); }
+.btn-dark { background: var(--surface-inverse); color: var(--on-surface-inverse); margin-top: var(--gutter-md); }
+.btn-dark:hover { background: var(--primary); color: var(--on-primary); }
 
-          <div class="empty-state">
-            <div class="empty-state-text">
-              <span class="label-sm text-primary" data-i18n="gigs_next">PRÓXIMAS FECHAS</span>
-              <p class="body-lg" data-i18n="gigs_empty">
-                No hay fechas anunciadas todavía. Si quieres que toquemos en tu sala o en tu evento, escríbenos.
-              </p>
-            </div>
-            <a href="mailto:lashout.hard25@gmail.com?subject=Booking%20LASHOUT" class="btn btn-secondary" data-i18n="gigs_booking">Contratación</a>
-          </div>
+.btn-info {
+  background: var(--surface); color: var(--on-surface);
+  border: 2px solid var(--outline);
+  padding: var(--gutter-xs) var(--gutter-md);
+  font-family: var(--font-body); font-weight: 700; font-size: 13px;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  transition: background-color var(--t), color var(--t);
+}
+.btn-info:hover, .btn-info[aria-expanded="true"] { background: var(--surface-inverse); color: var(--on-surface-inverse); }
 
-          <div class="gigs">
-            <span class="label-sm text-variant" data-i18n="gigs_archive">ARCHIVO DE DIRECTOS RECIENTES</span>
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--surface);
+  border-bottom: 4px solid var(--outline);
+}
 
-            <ul class="gig-list">
-              <li class="gig">
-                <span class="gig-date label-lg">07 DIC 2026</span>
-                <span class="gig-venue title-lg">MASIA DE LA GUINEUETA</span>
-                <span class="gig-city body-md">Barcelona</span>
-                <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-1" aria-expanded="false" aria-controls="gig-1" data-i18n="gig_info_btn">Info</button>
-                </div>
-                <div id="gig-1" class="gig-detail" hidden>
-                  BANDAS: LASHOUT + MESTIZA + CUELGUE + DERRADEIRO NIVEL · TAQUILLA INVERSA
-                </div>
-              </li>
+.header-inner {
+  min-height: 80px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--gutter-lg);
+}
 
-              <li class="gig">
-                <span class="gig-date label-lg">28 NOV 2026</span>
-                <span class="gig-venue title-lg">ROCKETES (KASAL JOVES ROQUETES)</span>
-                <span class="gig-city body-md">Barcelona</span>
-                <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-2" aria-expanded="false" aria-controls="gig-2" data-i18n="gig_info_btn">Info</button>
-                </div>
-                <div id="gig-2" class="gig-detail" hidden>
-                  BANDAS: LASHOUT + ALKYMIA + LOCRIA + HEAVEN · ENTRADA GRATUITA
-                </div>
-              </li>
+.logo { display: inline-flex; align-items: center; }
+.logo img { max-height: 48px; width: auto; object-fit: contain; }
 
-              <li class="gig">
-                <span class="gig-date label-lg">24 OCT 2026</span>
-                <span class="gig-venue title-lg">PALAU ALOS</span>
-                <span class="gig-city body-md">Barcelona</span>
-                <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-3" aria-expanded="false" aria-controls="gig-3" data-i18n="gig_info_btn">Info</button>
-                </div>
-                <div id="gig-3" class="gig-detail" hidden>
-                  BANDAS: LASHOUT + WHITEHOLE + HEAVEN + ERISXP · Set completo grabado en vídeo — Disponible en YouTube (@lashout-hc).
-                </div>
-              </li>
+.header-right { display: flex; align-items: center; gap: var(--gutter-lg); }
+.main-nav { display: flex; align-items: center; gap: var(--gutter-xl); }
 
-              <li class="gig">
-                <span class="gig-date label-lg">26 SEP 2026</span>
-                <span class="gig-venue title-lg">LA CINETIKA</span>
-                <span class="gig-city body-md">Barcelona</span>
-                <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-4" aria-expanded="false" aria-controls="gig-4" data-i18n="gig_info_btn">Info</button>
-                </div>
-                <div id="gig-4" class="gig-detail" hidden>
-                  Noche de hardcore DIY en el distrito de Sant Andreu. BANDAS: LASHOUT + BLOQUE + FLASH + DAMASCO + DARK SIDE OF SOUL · Set completo grabado en vídeo disponible en YouTube · Taquilla Inversa
-                </div>
-              </li>
+.nav-link {
+  font-family: var(--font-body); font-weight: 700; font-size: 15px;
+  line-height: 1.2; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--on-surface);
+  transition: color var(--t), background-color var(--t);
+}
+.nav-link:hover { color: var(--primary); }
 
-              <li class="gig">
-                <span class="gig-date label-lg">19 SEP 2026</span>
-                <span class="gig-venue title-lg">SmadFest</span>
-                <span class="gig-city body-md">Barcelona</span>
-                <div class="gig-action">
-                  <button type="button" class="btn-info" data-target="gig-5" aria-expanded="false" aria-controls="gig-5" data-i18n="gig_info_btn">Info</button>
-                </div>
-                <div id="gig-5" class="gig-detail" hidden>
-                  Festival independiente de verano — Grabación en directo disponible en YouTube. ENTRADA GRATUITA
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
+.nav-link-box {
+  background: var(--surface-inverse); color: var(--on-surface-inverse);
+  padding: var(--gutter-sm) var(--gutter-md);
+  border: 2px solid var(--outline);
+}
+.nav-link-box:hover { background: var(--primary); color: var(--on-primary); }
 
-      <!-- 5.5 GALERÍA (DESPUÉS DE DIRECTOS) -->
-      <section id="galeria" class="section">
-        <div class="container section-inner">
-          <div class="section-head">
-            <h2 class="display-lg" data-i18n="gallery_title">Galería</h2>
-            <span class="label-lg text-variant" data-i18n="gallery_sub">FOTOS DE DIRECTO / DIY</span>
-          </div>
+.lang-btn {
+  background: var(--surface-inverse); color: var(--on-surface-inverse);
+  border: 2px solid var(--outline);
+  padding: var(--gutter-xs) var(--gutter-md);
+  font-family: var(--font-body); font-weight: 700; font-size: 13px;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color var(--t), color var(--t);
+}
+.lang-btn:hover { background: var(--primary); color: var(--on-primary); }
 
-          <div class="gallery-grid">
-            <!-- 1. SMADFEST (19 SEP 2026) -->
-            <figure class="gallery-item" data-title="SMADFEST" data-date="19 SEP 2026" data-info="BANDAS: LASHOUT · Set completo grabado en vídeo.">
-              <img src="img/galeria/foto1.jpg" alt="LASHOUT en directo en SmadFest" loading="lazy">
-            </figure>
+.section { border-bottom: 4px solid var(--outline); background: var(--surface); }
+.section-inner { padding-top: var(--section); padding-bottom: var(--section); display: flex; flex-direction: column; gap: var(--gutter-lg); }
+.section-inner-wide { gap: var(--gutter-xl); }
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--gutter-md); }
 
-            <!-- 2. SMADFEST (Alex) -->
-            <figure class="gallery-item" data-title="SMADFEST" data-date="19 SEP 2026" data-info="ALEX DANDOLE EMOTISA INSANA · BANDAS: LASHOUT · Set completo grabado en vídeo.">
-              <img src="img/galeria/foto7.jpg" alt="LASHOUT en directo en SmadFest" loading="lazy">
-            </figure>
+.hero-inner { padding-top: var(--section); padding-bottom: var(--section); display: flex; flex-direction: column; gap: var(--gutter-xl); }
+.stamp-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--gutter-md); padding-bottom: var(--gutter-sm); border-bottom: 2px solid var(--outline); }
+.hero-wordmark { position: relative; width: 100%; padding: var(--gutter-md) 0; }
+.wordmark-img { width: 100%; max-width: 800px; height: auto; display: block; }
+.hero-bottom { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--gutter-xl); padding-top: var(--gutter-md); border-top: 4px solid var(--outline); }
+.hero-sub { font-family: var(--font-display); font-size: 32px; line-height: 1.1; letter-spacing: 0.02em; text-transform: uppercase; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--gutter-md); }
 
-            <!-- 3. LA CINETIKA (26 SEP 2026) -->
-            <figure class="gallery-item" data-title="LA CINETIKA" data-date="26 SEP 2026" data-info="BANDAS: LASHOUT · Set completo grabado en vídeo.">
-              <img src="img/galeria/foto13.jpg" alt="LASHOUT en directo en La Cinetika" loading="lazy">
-            </figure>
+.about { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 1fr); gap: var(--gutter-xl); align-items: start; }
+.about-copy { display: flex; flex-direction: column; gap: var(--gutter-md); max-width: 40rem; }
+.about-facts { display: flex; flex-direction: column; border: 4px solid var(--outline); }
+.about-facts li { display: flex; flex-direction: column; gap: var(--gutter-xs); padding: var(--gutter-lg); border-bottom: 4px solid var(--outline); }
+.about-facts li:last-child { border-bottom: 0; }
 
-            <!-- 4. LA CINETIKA (26 SEP 2026) -->
-            <figure class="gallery-item" data-title="LA CINETIKA" data-date="2026" data-info="Noche de hardcore DIY en el distrito de Sant Andreu. BANDAS: LASHOUT + BLOQUE + FLASH + DAMASCO + DARK SIDE OF SOUL · Set completo grabado en vídeo disponible en YouTube · Taquilla Inversa">
-              <img src="img/galeria/foto14.jpg" alt="LASHOUT en directo en La Cinetika" loading="lazy">
-            </figure>
+.channel-link {
+  font-family: var(--font-body); font-weight: 700; font-size: 15px;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--primary);
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px;
+}
+.channel-link:hover { color: var(--on-surface); }
 
-            <!-- 5. PALAU ALOS (24 OCT 2026) -->
-            <figure class="gallery-item" data-title="PALAU ALOS" data-date="24 OCT 2026" data-info="BANDAS: LASHOUT + WHITEHOLE + HEAVEN + ERISXP · Set completo grabado en vídeo — Disponible en YouTube (@lashout-hc).">
-              <img src="img/galeria/foto4.jpg" alt="LASHOUT en directo en Palau Alós" loading="lazy">
-            </figure>
+.video-card { border: 4px solid var(--outline); background: var(--surface); }
+.video-card-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--gutter-md); padding: var(--gutter-sm) var(--gutter-lg);
+  background: var(--surface-inverse); color: var(--on-surface-inverse);
+  border-bottom: 4px solid var(--outline);
+}
+.video-card-body { display: grid; grid-template-columns: 1fr; }
+.video-frame { position: relative; background: var(--surface-inverse); border-bottom: 4px solid var(--outline); }
+.video-link { display: block; position: relative; }
+.video-link img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 30%; }
 
-            <!-- 6. PALAU ALOS (24 OCT 2026) -->
-            <figure class="gallery-item" data-title="PALAU ALOS" data-date="24 OCT 2026" data-info="BANDAS: LASHOUT + WHITEHOLE + HEAVEN + ERISXP · Set completo grabado en vídeo — Disponible en YouTube (@lashout-hc).">
-              <img src="img/galeria/foto8.jpg" alt="LASHOUT en directo en Palau Alós" loading="lazy">
-            </figure>
+.play-badge {
+  position: absolute; left: var(--gutter-lg); bottom: var(--gutter-lg);
+  padding: var(--gutter-md) var(--gutter-lg);
+  background: var(--primary); color: var(--on-primary);
+  border: 4px solid var(--outline);
+  font-family: var(--font-body); font-weight: 700; font-size: 15px;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  transition: background-color var(--t), color var(--t);
+}
+.video-link:hover .play-badge { background: var(--surface-inverse); color: var(--on-surface-inverse); }
 
-            <!-- 7. ROCKETES (28 NOV 2026) -->
-            <figure class="gallery-item" data-title="ROCKETES" data-date="28 NOV 2026" data-info="BANDAS: LASHOUT + ALKYMIA + LOCRIA + HEAVEN · ENTRADA GRATUITA">
-              <img src="img/galeria/foto3.jpg" alt="LASHOUT en directo en Rocketes" loading="lazy">
-            </figure>
+.video-info { padding: var(--gutter-xl); display: flex; flex-direction: column; justify-content: space-between; gap: var(--gutter-lg); background: var(--surface); }
+.video-info-top, .video-info-bottom { display: flex; flex-direction: column; gap: var(--gutter-md); }
+.video-info-bottom { gap: var(--gutter-sm); padding-top: var(--gutter-md); border-top: 2px solid var(--outline); }
+.video-list { display: flex; flex-direction: column; gap: var(--gutter-xs); font-family: var(--font-body); font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
 
-            <!-- 8. ROCKETES (28 NOV 2026) -->
-            <figure class="gallery-item" data-title="ROCKETES" data-date="28 NOV 2026" data-info="BANDAS: LASHOUT + ALKYMIA + LOCRIA + HEAVEN · ENTRADA GRATUITA">
-              <img src="img/galeria/foto25.jpg" alt="LASHOUT en directo en Rocketes" loading="lazy">
-            </figure>
+.empty-state {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--gutter-lg); padding: var(--gutter-xl);
+  background: var(--surface-container); border: 4px solid var(--outline);
+}
+.empty-state-text { display: flex; flex-direction: column; gap: var(--gutter-xs); max-width: 65ch; }
+.gigs { display: flex; flex-direction: column; gap: var(--gutter-sm); }
+.gig-list { width: 100%; border-top: 4px solid var(--outline); border-bottom: 4px solid var(--outline); }
 
-            <!-- 9. MASIA DE LA GUINAUETA (07 DIC 2026) -->
-            <figure class="gallery-item" data-title="MASIA DE LA GUINAUETA" data-date="07 DIC 2026" data-info="BANDAS: LASHOUT + MESTIZA + CUELGUE + DERRADEIRO NIVEL · TAQUILLA INVERSA">
-              <img src="img/galeria/foto35.jpg" alt="LASHOUT en directo en Masia de la Guinaueta" loading="lazy">
-            </figure>
+.gig { display: grid; grid-template-columns: repeat(12, 1fr); align-items: center; gap: var(--gutter-md); padding: var(--gutter-md) var(--gutter-sm); transition: background-color var(--t); }
+.gig + .gig { border-top: 2px solid var(--outline); }
+.gig:hover { background: var(--surface-container); }
+.gig-date { grid-column: span 3; color: var(--primary); font-variant-numeric: tabular-nums; }
+.gig-venue { grid-column: span 5; text-transform: uppercase; }
+.gig-city { grid-column: span 2; text-transform: uppercase; color: var(--on-surface-variant); }
+.gig-action { grid-column: span 2; display: flex; justify-content: flex-end; }
+.gig-detail { grid-column: 1 / -1; padding-top: var(--gutter-sm); border-top: 2px solid var(--outline); }
+.gig-detail[hidden] { display: none; }
 
-            <!-- 10. ENSAYO / LOCAL (2026) -->
-            <figure class="gallery-item" data-title="ENSAYO / LOCAL" data-date="2026" data-info="ENSAYANDO Y COMPONIENDO :)">
-              <img src="img/galeria/foto12.jpg" alt="LASHOUT en el local de ensayo" loading="lazy">
-            </figure>
-          </div>
+.section-socials { border-bottom: 0; }
+.socials-head { padding-top: var(--section); padding-bottom: var(--gutter-lg); }
+.socials-head h2 { margin-bottom: var(--gutter-md); }
+.social-list { width: 100%; border-top: 4px solid var(--outline); border-bottom: 4px solid var(--outline); }
+.social-list li + li { border-top: 4px solid var(--outline); }
+.social-link { max-width: var(--maxw); margin: 0 auto; padding: var(--gutter-xl); display: flex; align-items: baseline; justify-content: space-between; gap: var(--gutter-lg); transition: background-color var(--t), color var(--t); }
+.social-list li:hover { background: var(--surface-inverse); color: var(--on-surface-inverse); }
 
-          <!-- Créditos de fotógrafos centrados -->
-          <div class="gallery-credits">
-            <span class="label-sm text-variant" data-i18n="gallery_credits_label">FOTOS POR:</span>
-            <ul class="photographers-list">
-              <li>
-                <a href="https://www.instagram.com/escena.eterna/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="foto-sharon">
-                  Sharon <span>@escena.eterna</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://www.instagram.com/batallamariona/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="foto-mariona">
-                  Mariona Batalla <span>@batallamariona</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://www.instagram.com/nogaless.photo/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="foto-nogales">
-                  Alejandro Nogales <span>@nogaless.photo</span>
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
+.contact { background: var(--surface-inverse); color: var(--on-surface-inverse); border-bottom: 4px solid var(--outline); }
+.contact-inner { padding-top: var(--section); padding-bottom: var(--section); display: flex; flex-direction: column; gap: var(--gutter-lg); }
+.contact-text { max-width: 65ch; }
+.contact-mail { font-size: clamp(1.35rem, 7vw, 5rem); word-break: break-word; overflow-wrap: anywhere; transition: color var(--t); }
+.contact-mail:hover { color: #9FB6C4; }
+.contact :focus-visible, .site-footer :focus-visible { outline-color: var(--on-surface-inverse); }
 
-      <!-- 6. REDES -->
-      <section id="redes" class="section section-socials">
-        <div class="container socials-head">
-          <h2 class="label-lg text-primary" data-i18n="socials_title">Redes</h2>
-        </div>
+.site-footer { background: var(--surface-inverse); color: var(--on-surface-inverse); }
+.footer-inner { padding-top: var(--gutter-lg); padding-bottom: var(--gutter-lg); display: flex; align-items: flex-start; justify-content: space-between; }
+.footer-left { display: flex; align-items: center; gap: var(--gutter-md); }
+.footer-credit { text-align: right; display: flex; align-items: center; height: 100%; }
+.footer-copyright { padding-bottom: var(--gutter-lg); border-top: 1px solid #222; margin-top: var(--gutter-md); }
 
-        <nav aria-label="Redes sociales de LASHOUT">
-          <ul class="social-list">
-            <li>
-              <a href="https://www.instagram.com/lashout.hc/" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-instagram">
-                <span class="social-name display-lg">Instagram</span>
-                <span class="label-lg">@lashout.hc</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.youtube.com/@lashout-hc" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-youtube">
-                <span class="social-name display-lg">YouTube</span>
-                <span class="label-lg">@lashout-hc</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.tiktok.com/@lashout.hc?_r=1&_t=ZN-9CF8aZMmHcU" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-tiktok">
-                <span class="social-name display-lg">TikTok</span>
-                <span class="label-lg">@lashout.hc</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.facebook.com/share/1GXM6tRvZL/" target="_blank" rel="noopener noreferrer" class="social-link" data-goatcounter-click="redes-facebook">
-                <span class="social-name display-lg">Facebook</span>
-                <span class="label-lg">LASHOUT HC</span>
-              </a>
-            </li>
-          </ul>
-        </nav>
-      </section>
+.contact-form { display: flex; flex-direction: column; gap: var(--gutter-lg); max-width: 600px; margin-top: var(--gutter-xl); margin-bottom: var(--gutter-xl); width: 100%; }
+.form-group { display: flex; flex-direction: column; gap: var(--gutter-xs); width: 100%; }
+.form-group label { color: var(--surface); font-size: 14px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
 
-      <!-- 7. CONTACTO (sección oscura) -->
-      <section id="contacto" class="contact">
-        <div class="container contact-inner">
-          <span class="label-lg" data-i18n="contact_label">CONTACTO</span>
-          <p class="title-lg contact-text" data-i18n="contact_text">
-            Conciertos, entrevistas, colaboraciones y prensa.
-          </p>
-          
-          <form action="https://formspree.io/f/mjyrwjwo" method="POST" class="contact-form">
-            <input type="hidden" name="_next" value="https://lashoutofficialwebsite.netlify.app/#musica">
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%; padding: var(--gutter-md);
+  background-color: var(--surface-inverse) !important;
+  border: 2px solid var(--surface) !important;
+  color: var(--surface) !important;
+  font-family: var(--font-body); font-size: 16px;
+  box-sizing: border-box; transition: border-color var(--t);
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: #888; opacity: 1; }
 
-            <div class="form-group">
-              <label for="nombre" class="label-sm" data-i18n="contact_name">Nombre / Banda</label>
-              <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre o el de tu banda">
-            </div>
-            
-            <div class="form-group">
-              <label for="email" class="label-sm" data-i18n="contact_email">Email</label>
-              <input type="email" id="email" name="email" required placeholder="tu@email.com">
-            </div>
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus { outline: none; border-color: var(--primary) !important; }
 
-            <div class="form-group">
-              <label for="asunto" class="label-sm" data-i18n="contact_subject">Asunto</label>
-              <select id="asunto" name="asunto" required>
-                <option value="" disabled selected>Selecciona un motivo...</option>
-                <option value="Concierto">Concierto / Booking</option>
-                <option value="Entrevista">Entrevista / Prensa</option>
-                <option value="Colaboracion">Colaboración</option>
-                <option value="Otro">Otro</option>
-              </select>
-            </div>
-            
-            <div class="form-group">
-              <label for="mensaje" class="label-sm" data-i18n="contact_message">Mensaje</label>
-              <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Cuéntanos qué necesitas..."></textarea>
-            </div>
+.contact-form select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F3F0EF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat; background-position: right 1rem center; background-size: 1em; cursor: pointer;
+}
+.contact-form select option { background: var(--surface-inverse); color: var(--surface); }
 
-            <button type="submit" class="btn btn-primary" data-i18n="contact_send">Enviar mensaje</button>
-          </form>
+.contact-form .btn {
+  align-self: flex-start;
+  background-color: var(--primary) !important;
+  color: var(--on-primary) !important;
+  border: 4px solid var(--outline) !important;
+}
+.contact-form .btn:hover { background-color: var(--surface-inverse) !important; color: var(--surface) !important; }
 
-          <p class="body-md" style="margin-top: 2rem; font-size: 14px; color: var(--surface);" data-i18n="contact_or">
-            O si lo prefieres, escríbenos directamente a: <br>
-            <a href="mailto:lashout.hard25@gmail.com" class="contact-mail text-primary" style="font-size: 1.2rem; display: inline-block; margin-top: 8px;">
-              lashout.hard25@gmail.com
-            </a>
-          </p>
-        </div>
-      </section>
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--gutter-md); }
+.gallery-item { margin: 0; border: 4px solid var(--outline); background: var(--surface-inverse); overflow: hidden; aspect-ratio: 4 / 3; cursor: pointer; }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.15); transition: filter var(--t), transform var(--t); }
+.gallery-item:hover img, .gallery-item:active img { filter: grayscale(0%) contrast(1); transform: scale(1.04); }
 
-    </main>
+.gallery-modal { padding: 0; border: 4px solid var(--surface); background: var(--surface-inverse); color: var(--surface); max-width: 900px; width: 92%; margin: auto; }
+.gallery-modal::backdrop { background: rgba(0, 0, 0, 0.85); }
+.gallery-modal-content { position: relative; display: flex; flex-direction: column; }
+.gallery-modal-content img { width: 100%; max-height: 65vh; object-fit: contain; background: #000; }
+.modal-close { position: absolute; top: var(--gutter-sm); right: var(--gutter-sm); background: var(--surface-inverse); color: var(--surface); border: 2px solid var(--surface); width: 40px; height: 40px; font-weight: 700; font-size: 18px; line-height: 1; cursor: pointer; z-index: 2; transition: background-color var(--t), color var(--t); }
+.modal-close:hover { background: var(--primary); color: var(--on-primary); }
+.modal-info { padding: var(--gutter-lg); display: flex; flex-direction: column; gap: var(--gutter-xs); border-top: 4px solid var(--surface); }
 
-    <!-- 8. PIE -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-left">
-          <span class="body-md">Lashout, Barcelona.</span>
-          <span class="label-sm">BCN HC</span>
-        </div>
-        
-        <div class="footer-credit">
-          <span class="body-md text-variant" style="color: #888; font-size: 14px;">
-            Web programada por <strong style="color: var(--surface); letter-spacing: 0.05em;">ALEX</strong> (Guitarra)
-          </span>
-        </div>
-      </div>
+.gallery-credits { margin-top: var(--gutter-lg); padding-top: var(--gutter-md); border-top: 2px solid var(--outline); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; text-align: center; gap: var(--gutter-md); }
+.photographers-list { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gutter-md); }
+.photographers-list a { font-family: var(--font-body); font-weight: 700; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--on-surface); border-bottom: 2px solid var(--primary); padding-bottom: 2px; transition: color var(--t), border-color var(--t); }
+.photographers-list a span { color: var(--primary); font-weight: 500; text-transform: none; letter-spacing: 0; margin-left: 4px; }
+.photographers-list a:hover { color: var(--primary); border-color: var(--on-surface); }
+.photographers-list a:hover span { color: var(--on-surface); }
 
-      <!-- Frase de derechos reservados -->
-      <div class="container footer-copyright">
-        <p class="label-sm" style="color: #888; text-transform: none; letter-spacing: 0.02em; text-align: center; margin-top: 1rem;">
-          © 2026 LASHOUT. Todos los derechos reservados. Diseño y programación originales — queda prohibida su reproducción total o parcial sin autorización.
-        </p>
-      </div>
-    </footer>
+.btn:active, .btn-info:active, .nav-link:active, .social-list li:active, .gig:active { background: var(--surface-inverse); color: var(--on-surface-inverse); }
+.btn-primary:active { background: var(--surface-inverse); }
+.btn-dark:active { background: var(--primary); color: var(--on-primary); }
+.gig:active { background: var(--surface-container); color: var(--on-surface); }
 
-  </div> <!-- Cierre de .page -->
+@media (min-width: 1024px) {
+  .video-card-body { grid-template-columns: 2fr 1fr; }
+  .video-frame { border-bottom: 0; border-right: 4px solid var(--outline); }
+  .about { grid-template-columns: minmax(0, 1.4fr) minmax(16rem, 1fr); }
+}
 
-  <!-- Modal para ampliar fotos de la galería -->
-  <dialog id="gallery-modal" class="gallery-modal">
-    <div class="gallery-modal-content">
-      <button type="button" id="close-modal" class="modal-close" aria-label="Cerrar">✕</button>
-      <img id="modal-img" src="" alt="">
-      <div class="modal-info">
-        <span id="modal-date" class="label-sm text-primary"></span>
-        <h3 id="modal-title" class="headline-lg"></h3>
-        <p id="modal-desc" class="body-md"></p>
-      </div>
-    </div>
-  </dialog>
+@media (max-width: 1024px) { .about { grid-template-columns: 1fr; } }
 
-  <script src="script.js"></script>
-  <script data-goatcounter="https://axxlfck33.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
-</html>
+@media (max-width: 860px) {
+  :root { --section: 48px; }
+  .container { padding-left: max(var(--gutter-lg), env(safe-area-inset-left)); padding-right: max(var(--gutter-lg), env(safe-area-inset-right)); }
+  html { scroll-padding-top: 0; }
+  .site-header { position: static; }
+  .header-inner { flex-direction: column; align-items: stretch; gap: var(--gutter-md); padding-top: var(--gutter-md); padding-bottom: var(--gutter-md); }
+  .logo { justify-content: flex-start; }
+  .header-right { flex-direction: column; align-items: stretch; gap: var(--gutter-md); width: 100%; }
+  .main-nav { display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch; gap: var(--gutter-sm); }
+  .nav-link, .nav-link-box { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: var(--gutter-sm) var(--gutter-xs); border: 2px solid var(--outline); font-size: 12px; letter-spacing: 0.04em; text-align: center; }
+  .lang-btn { align-self: flex-start; min-height: 44px; padding: var(--gutter-sm) var(--gutter-lg); }
+  .hero-sub { font-size: 26px; }
+  .social-link { padding: var(--gutter-lg); }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .hero-inner { gap: var(--gutter-lg); }
+  .stamp-line { gap: var(--gutter-xs); }
+  .hero-bottom { flex-direction: column; align-items: stretch; gap: var(--gutter-lg); }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .btn { width: 100%; min-height: 52px; padding: var(--gutter-md); text-align: center; }
+  .section-head { flex-direction: column; align-items: flex-start; gap: var(--gutter-sm); }
+  .video-card-bar { padding: var(--gutter-sm) var(--gutter-md); }
+  .video-card-bar .label-sm:last-child { display: none; }
+  .play-badge { left: var(--gutter-md); bottom: var(--gutter-md); padding: var(--gutter-sm) var(--gutter-md); font-size: 12px; }
+  .video-info { padding: var(--gutter-lg); }
+  .empty-state { padding: var(--gutter-lg); align-items: stretch; }
+  .gig { grid-template-columns: 1fr auto; grid-template-areas: "date action" "venue venue" "city city"; row-gap: var(--gutter-xs); column-gap: var(--gutter-md); padding: var(--gutter-md) 0; }
+  .gig-date { grid-area: date; grid-column: auto; }
+  .gig-action { grid-area: action; grid-column: auto; justify-content: flex-end; }
+  .gig-venue { grid-area: venue; grid-column: auto; font-size: 20px; }
+  .gig-city { grid-area: city; grid-column: auto; font-size: 14px; }
+  .gig-detail { grid-column: 1 / -1; }
+  .btn-info { min-height: 44px; min-width: 88px; }
+  .social-link { flex-direction: column; align-items: flex-start; gap: var(--gutter-xs); padding: var(--gutter-lg); min-height: 88px; }
+  .contact-inner { gap: var(--gutter-md); }
+  .footer-inner { flex-direction: column; align-items: flex-start; gap: var(--gutter-md); }
+  .footer-left { flex-direction: column; align-items: flex-start; gap: var(--gutter-xs); }
+  .footer-credit { text-align: left; padding-top: var(--gutter-sm); border-top: 1px solid #333; width: 100%; }
+  .contact-form .btn { align-self: stretch; width: 100%; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-credits { flex-direction: column; align-items: center; gap: var(--gutter-sm); }
+}
+
+@media (max-width: 380px) {
+  .main-nav { grid-template-columns: repeat(2, 1fr); }
+  .hero-sub { font-size: 22px; }
+  .title-lg { font-size: 19px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+/* ---------- 23. Página Merch (Próximamente) ---------- */
+.nav-link.active {
+  color: var(--primary);
+  border-bottom: 3px solid var(--primary);
+}
+
+.merch-soon {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--gutter-lg);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.merch-soon-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gutter-sm);
+}
+
+.merch-soon-img {
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  justify-content: center;
+}
+
+.merch-soon-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 4px solid var(--outline);
+}
+
+@media (max-width: 640px) {
+  .merch-soon {
+    padding: 0;
+    gap: var(--gutter-md);
+  }
+  .merch-soon-img {
+    max-width: 100%;
+  }
+}
