@@ -57,3 +57,13 @@ gig_info_btn: "Info",
 socials_title: "Xarxes",
 contact_label: "CONTACTE",
 contact_text: "Concerts, entrevistes, col·laboracions i premsa.",
+// Botones "Info" de Directos
+document.querySelectorAll('.btn-info').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var detail = document.getElementById(btn.dataset.target);
+    if (!detail) return;
+    var abierto = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!abierto));
+    detail.hidden = abierto;
+  });
+});
